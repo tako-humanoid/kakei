@@ -56,7 +56,7 @@ func send_data(amount,merchant,category,payment_method):
 	if http_request.get_http_client_status() != HTTPClient.STATUS_DISCONNECTED:
 		print("まだ通信中です、前の処理が終わるまでまってね")
 	
-	var url = "https://script.google.com/macros/s/AKfycbwV-zoUOnQPCinJSLjzY3BlRmK4f-7QI_kNVBPUtdw-Z7uar84pqJOWKNlfNYj9y-dWZg/exec"
+	var url = ""
 	var body = JSON.stringify({
 		"amount": amount,
 		"merchant": merchant,
