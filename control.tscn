@@ -1,0 +1,190 @@
+[gd_scene format=3 uid="uid://kat0akws53kx"]
+
+[ext_resource type="Script" uid="uid://dgm22psuqljlg" path="res://control.gd" id="1_0fbet"]
+
+[sub_resource type="Theme" id="Theme_62e2m"]
+default_font_size = 60
+
+[sub_resource type="Theme" id="Theme_qtu10"]
+default_font_size = 60
+
+[sub_resource type="Theme" id="Theme_ee4bf"]
+default_font_size = 60
+
+[sub_resource type="Theme" id="Theme_kbped"]
+default_font_size = 60
+
+[sub_resource type="LabelSettings" id="LabelSettings_fj5cn"]
+font_size = 40
+
+[sub_resource type="Theme" id="Theme_iy58a"]
+default_font_size = 60
+
+[sub_resource type="LabelSettings" id="LabelSettings_6a6wx"]
+font_size = 40
+
+[sub_resource type="Theme" id="Theme_sky72"]
+default_font_size = 60
+
+[sub_resource type="LabelSettings" id="LabelSettings_0fbet"]
+font_size = 40
+
+[sub_resource type="Theme" id="Theme_fj5cn"]
+default_font_size = 60
+
+[sub_resource type="Theme" id="Theme_0ytqx"]
+default_font_size = 100
+
+[node name="Control" type="Control" unique_id=352472235]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0fbet")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1626590199]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 200
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=941681443]
+layout_mode = 2
+
+[node name="Upper" type="Panel" parent="MarginContainer/VBoxContainer" unique_id=1003346193]
+custom_minimum_size = Vector2(0, 500)
+layout_mode = 2
+
+[node name="Middle" type="Panel" parent="MarginContainer/VBoxContainer" unique_id=251533915]
+custom_minimum_size = Vector2(0, 800)
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/VBoxContainer/Middle" unique_id=2142971673]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -401.0
+offset_top = -401.0
+offset_right = 401.0
+offset_bottom = 401.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 2
+theme_override_constants/v_separation = 2
+columns = 2
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/Middle/GridContainer" unique_id=1798699904]
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+theme = SubResource("Theme_62e2m")
+text = "収入"
+
+[node name="Button2" type="Button" parent="MarginContainer/VBoxContainer/Middle/GridContainer" unique_id=1082919191]
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+theme = SubResource("Theme_qtu10")
+text = "資産移動"
+
+[node name="Button3" type="Button" parent="MarginContainer/VBoxContainer/Middle/GridContainer" unique_id=323288878]
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+theme = SubResource("Theme_ee4bf")
+text = "投資"
+
+[node name="Button4" type="Button" parent="MarginContainer/VBoxContainer/Middle/GridContainer" unique_id=828212074]
+custom_minimum_size = Vector2(400, 1)
+layout_mode = 2
+theme = SubResource("Theme_kbped")
+text = "消費"
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/Middle" unique_id=1929491195]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Middle/MarginContainer" unique_id=1014272374]
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/Middle/MarginContainer/VBoxContainer" unique_id=1128769778]
+layout_mode = 2
+text = "使ったお金"
+label_settings = SubResource("LabelSettings_fj5cn")
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/Middle/MarginContainer/VBoxContainer" unique_id=2056702504]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme = SubResource("Theme_iy58a")
+virtual_keyboard_type = 2
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/Middle/MarginContainer/VBoxContainer" unique_id=1981166081]
+layout_mode = 2
+text = "用途"
+label_settings = SubResource("LabelSettings_6a6wx")
+
+[node name="LineEdit2" type="LineEdit" parent="MarginContainer/VBoxContainer/Middle/MarginContainer/VBoxContainer" unique_id=1996178525]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme = SubResource("Theme_sky72")
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/Middle/MarginContainer/VBoxContainer" unique_id=2066996262]
+layout_mode = 2
+text = "決済方法"
+label_settings = SubResource("LabelSettings_0fbet")
+
+[node name="LineEdit3" type="LineEdit" parent="MarginContainer/VBoxContainer/Middle/MarginContainer/VBoxContainer" unique_id=1788340871]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme = SubResource("Theme_fj5cn")
+
+[node name="FinalBtn" type="Button" parent="MarginContainer/VBoxContainer/Middle/MarginContainer/VBoxContainer" unique_id=1919742368]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme = SubResource("Theme_0ytqx")
+text = "送信"
+
+[node name="Lower" type="Panel" parent="MarginContainer/VBoxContainer" unique_id=382115465]
+custom_minimum_size = Vector2(0, 600)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/Lower" unique_id=293103524]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Lower/MarginContainer" unique_id=1877301102]
+layout_mode = 2
+
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=938749043]
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Middle/GridContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Middle/GridContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Middle/GridContainer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Middle/GridContainer/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Middle/MarginContainer/VBoxContainer/FinalBtn" to="." method="_on_final_btn_pressed"]

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dc3bhfx66rusd"]
+
+[ext_resource type="Script" uid="uid://bhrgv3gnvndnr" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=734967268]
+script = ExtResource("1_ig7tw")
+
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=1615027230]
+max_redirects = 10
+
+[node name="Button" type="Button" parent="." unique_id=216520594]
+offset_right = 352.0
+offset_bottom = 167.0
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
